@@ -1,0 +1,11 @@
+node_modules/
+data/
+proxy/data/
+proxy/config.json
+proxy/auths/
+proxy/*.log
+*.err.log
+*.zip
+dist/
+.DS_Store
+Thumbs.db

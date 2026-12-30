@@ -1,0 +1,57 @@
+{
+  "name": "dsh-workbuddy-credits",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Show WorkBuddy credit usage per turn and remaining credits in DSH when the model is served through the local WorkBuddy gateway.",
+  "license": "MIT",
+  "author": "rain-Qing",
+  "homepage": "https://github.com/rain-Qing/dsh-workbuddy#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rain-Qing/dsh-workbuddy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rain-Qing/dsh-workbuddy/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "workbuddy",
+    "credits",
+    "openai-compatible"
+  ],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "src",
+    "cordis.patch.yml",
+    "build.mjs",
+    "proxy",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

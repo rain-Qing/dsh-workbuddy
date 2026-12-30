@@ -1,0 +1,4 @@
+- insert:
+    - id: workbuddy-credits
+      name: 'dsh-workbuddy-credits'
+      config: {}
